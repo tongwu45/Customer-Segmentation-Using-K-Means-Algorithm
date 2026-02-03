@@ -33,20 +33,20 @@ data <- read_excel("Online_Retail.xlsx")
 # 1. Data
 We obtain a dataset containing details of 884 unique consumers purchasing through a UK-based luxurious online bakery over a 12-month period of time. The bakery has operated for more than one year, yet the manager has only recently realized the importance of collecting and analyzing customer data to further boost the revenues. Specifically, during the initial year of operation (Year 1), the backery was only rougly recording a very limited set of customer level data, including only the location, total revenues, total order cancellations, and the rough purchase time (i.e., weekday vs. weekend) of each customer. In the current year (Year 2, which is ongoing), the management of the backery are keeping much more detailed customer transaction-level data, including total number of orders placed (to date), total number of products bought (to date), and price of each product bought. The backery has decided to initiate several marketing programs to further boost the popularity and revenues of the store. In particular, inspired by the notion of data-enabled decision making and the concept of customer heterogeneity, the bakery is willing to explore more into the characteristics of its customers and to design more targeted marketing communication strategies. Further the managers are indecisive between price promotions (i.e., discounts) and other types of advertising strategies (e.g., online campaigns). Hence they are also eager to learn the price sensitivity of its customers.
 
-# 2.1 Data Summaries and Visualisations
-## 2.1.1 Variable Explanations
+# 2 Data Summaries and Visualisations
+## 2.1 Variable Explanations
 In the dataset, we have 9 variables. The table below summarizes their descriptions and the year during which each of them is collected.
 <img width="1117" height="390" alt="截屏2026-02-03 下午12 06 39" src="https://github.com/user-attachments/assets/b678103c-119d-445b-8bc0-3e8a1aeba0b2" />
 
 
 Note that “orders” and “sales” are different, with the former counting the number of trasactions, while the later quantity of products. For example, a customer may have placed 100 orders during the year, while some of these orders include multiple products (hence, quantity of products), some include only one product. The value of “sales” is at least equal to, and in most of the cases, much larger than the value of “orders”. Our data analytics will be organized in two stages. In stage one, the objective is to use customer level data collected from Year 1 to do segmentation. In stage two, the objective is to evaluate customer price sensitivity by segment using Year 2 information on average sales and average price of each customer, together with the segment information obtained from Stage one.
 
-## 2.1.2 Data Preview
+## 2.2 Data Preview
 Here is a brief pre-view of the first few rows of our dataset:
 
 <img width="1119" height="250" alt="截屏2026-02-03 下午12 07 15" src="https://github.com/user-attachments/assets/39d35212-875b-4613-b235-792d02337015" />
 
-## 2.1.3 Data Visualisations
+## 2.3 Data Visualisations
 We can further visualize the dataset and understand variable distributions across properties by first plotting histograms for each variable and then examining the correlation between each pair of variables.
 
 <img width="622" height="596" alt="截屏2026-02-03 下午12 07 37" src="https://github.com/user-attachments/assets/abc4a1f7-5ff9-4116-af13-faf68ab347c4" />

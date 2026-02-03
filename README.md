@@ -165,7 +165,7 @@ plot1
 Judging from the plot above, we immediately notice that the 4 clusters are clearly distinct in terms of total revenues, with cluster 1 being the highest, followed by clusters 2, 3, and 4. Comparing the summary statistics (the mean level) of clustering variables per segment, we conclude that:
 <img width="1047" height="211" alt="截屏2026-02-03 下午12 12 47" src="https://github.com/user-attachments/assets/fd9a39a3-3d3e-4508-b77c-67378201ddfa" />
 
-## 4. Price Sensitivity per Customer Segment (Stage Two)
+# 4. Price Sensitivity per Customer Segment (Stage Two)
 Now that we have obtained our customer segments, it is time to exploit them further. A very critical metric that all marketers and retailers would like to understand is customer price sensitivity. Customer price sensitivity is supposed to have a substantial impact on the specific marketing strategies, especially price discount and promotion campaigns designed for each customer segment.
 
 Now we proceed with our analysis by the following steps:
@@ -174,7 +174,7 @@ Now we proceed with our analysis by the following steps:
   2. We estimate a linear model with average sales per customer on the left-hand side and average price level per customer, cluster index per customer, and the interaction term of the two at the right-hand side.
   3. We log-transform sales and price variables so that the coefficient of logged price is the elasticity.
      
-# 4.1 Numeric Analysis: Multiple Linear Regression
+## 4.1 Numeric Analysis: Multiple Linear Regression
 ## 4.1.1 Model Estimation
 As introduced at the beginning of this tutorial, to analyze customer price sensitivity, we estimate a linear regression model of average sales per customer on (1) average price and (2) cluster index per customer. Further, to evaluate the difference in price sensitivity across clusters, we add an interaction term between price and cluster variables price * cluster).
 
